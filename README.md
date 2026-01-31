@@ -1,3 +1,15 @@
+This repo serves as a minimally reporoducible example of a KMP project where [compose hot reload](https://github.com/JetBrains/compose-hot-reload) breaks on [KDE linux](https://github.com/JetBrains/compose-hot-reload/issues/469).
+
+To demonstrate the issue, follow the README in [compose hot reload](https://github.com/JetBrains/compose-hot-reload) and start from either Intellij or via the gradle task. Either should produce an exception very close to startup.
+
+Some system details:
+  OS: CachyOS x86_64
+  Kernel: Linux 6.18.7-2-cachyos
+  Uptime: 12 mins
+  DE: KDE Plasma 6.5.5
+  WM: KWin (Wayland)
+  Locale: en_US.UTF-8
+
 This is a Kotlin Multiplatform project targeting Desktop (JVM).
 
 * [/composeApp](./composeApp/src) is for code that will be shared across your Compose Multiplatform applications.
